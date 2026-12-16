@@ -1,0 +1,28 @@
+name: CaptureView card report
+description: Send your capture card's measurements, so the next version knows the card from the start.
+title: "CaptureView card report: "
+labels: ["CaptureView", "card-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! CaptureView fills in this form for you: **Settings > Optimize > Prepare a report > Open on GitHub**.
+        If the report field is empty, click in it and press Ctrl+V: the app has put the report on the clipboard.
+
+        Reports are public, along with your GitHub user name.
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: The text from CaptureView, unchanged. It is checked automatically, and an edited report may be refused.
+      placeholder: Paste the report here
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Optional. For example, what was connected to the card. Please leave out private details.
+    validations:
+      required: false
