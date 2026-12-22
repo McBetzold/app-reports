@@ -12,7 +12,7 @@ body:
     id: app
     attributes:
       label: App and version
-      placeholder: CaptureView 2.1
+      placeholder: RasterPlay 2.8.1
     validations:
       required: true
   - type: textarea
@@ -26,6 +26,6 @@ body:
     id: setup
     attributes:
       label: Your setup
-      description: Optional. Windows version and the hardware involved, such as the capture card, the console or the monitor.
+      description: Optional. Windows version and the hardware involved, such as the capture card, the console or the monitor. In RasterPlay, Settings > About > Report a problem > Copy report gives you these lines to paste here.
     validations:
       required: false
