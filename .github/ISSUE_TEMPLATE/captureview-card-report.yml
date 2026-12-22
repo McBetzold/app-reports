@@ -6,15 +6,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you! CaptureView fills in this form for you: **Settings > Optimize > Prepare a report > Open on GitHub**.
-        If the report field is empty, click in it and press Ctrl+V: the app has put the report on the clipboard.
+        Thank you! In RasterPlay: **Settings > Optimize > Share measurements > Copy report**.
+        Then click in the Report field below and press Ctrl+V.
 
         Reports are public, along with your GitHub user name.
   - type: textarea
     id: report
     attributes:
       label: Report
-      description: The text from CaptureView, unchanged. It is checked automatically, and an edited report may be refused.
+      description: The text from RasterPlay, unchanged. It is checked automatically, and an edited report may be refused.
       placeholder: Paste the report here
       render: json
     validations:
